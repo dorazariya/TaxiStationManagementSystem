@@ -1,0 +1,10 @@
+1122, Reuven, Lugasi, Hadera/Hashomer/13, 0555874440
+2233, Dorel, Peretz, Eilat/Hazamir/23, 0543325669
+333, Guy, Katzav, Ashkelon/Leonardo/56, 0578989789
+4455, Leonardo, Amit, Dimona/Gesher/1, 0536563232
+5566, Ariel, Hoshen, Tel Aviv/Nave/12/111, 0551235668
+6677, Roni, Sharon, Haifa/Harakeft/3,0543848391
+7788, Paz, Maman, Acre/Hagana/6, 0532589927
+888, Ido, Toledano, Or Akiva/Almog/15, 0529955441
+9900, Amit, gonen, Nahariya/Trompaldor/30, 054432109
+1010, Shay, Buchris, Holon/Balfor/34/gfgjv, 0547845874
