@@ -1,19 +1,18 @@
 # Taxi Station Management System 🚕
 
-Java **desktop application** built in Java Swing that simulates a small taxi station.  
-It’s my **first portfolio project** and is meant to show my skills in OOP, GUI and basic data management.
+A taxi station management system, including **driver and customer registration**, opening orders in real time, calculating ride costs by distance, and displaying a graphical interface in **Java Swing**.  
+Developed as part of an **object-oriented programming course in Java** and used as my first portfolio project.
 
 ---
 
-## 🔍 What the app does
+## 🔍 What's in the project
 
-- Manages **customers, taxis, managers and ride orders**
-- Login with **3 roles**:
-  - **Super Manager** – full control on data
-  - **Manager** – manages taxis and orders of their station
-  - **Customer** – views and updates their own details & rides
-- Uses **text files** for simple data storage (no DB)
-- Built with **clean OOP structure** (inheritance, polymorphism, collections)
+- **Driver and customer management**
+- **Opening new orders in real time**
+- **Calculating prices by distance**
+- **Intuitive user interface** with order status display
+- Simple **file-based storage** (no external database)
+- Clear separation between **roles**: Super Manager, Manager, Customer
 
 ---
 
@@ -22,6 +21,7 @@ It’s my **first portfolio project** and is meant to show my skills in OOP, GUI
 - **Language:** Java (JDK 21)
 - **GUI:** Swing (`JFrame`, `JDialog`, `JPanel`, menus, dialogs)
 - **Data Structures:** `ArrayList`, `HashMap`, `Hashtable`
+- **Persistence:** Text files in the `data/` folder
 - **IDE:** Eclipse
 
 ---
@@ -63,8 +63,9 @@ Super Manager can view and manage all system data: customers, taxis, managers, s
 
 ## 💡 What this project shows
 
-- Ability to design a **full OOP model** for a real-life system  
-- Experience with **desktop GUI** development in Java Swing  
-- Working with **files and collections** to connect data between objects  
+- **Object-oriented design (OOP)** in Java (inheritance, polymorphism, collections)
+- **Exception handling** in the business logic and GUI
+- **Intelligent system architecture** connecting drivers, customers, taxis and orders
+- Working with **files and collections** to manage data without a database
 - Building a project that is **clean, readable and easy to run** for reviewers (GitHub & LinkedIn)
 
