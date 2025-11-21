@@ -67,5 +67,5 @@ Super Manager can view and manage all system data: customers, taxis, managers, s
 - **Exception handling** in the business logic and GUI
 - **Intelligent system architecture** connecting drivers, customers, taxis and orders
 - Working with **files and collections** to manage data without a database
-- Building a project that is **clean, readable and easy to run** for reviewers (GitHub & LinkedIn)
+
 
